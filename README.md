@@ -10,9 +10,7 @@ I build tools for the infrastructure I want to operate: messaging bridges, VPN r
 |---|---|---|
 | **[SHMAX](https://github.com/SHMAX-Project/SHMAX)** | Read MAX chats and reply from Telegram topics. Run the bridge on your Debian server, with per-group send permissions, a delivery journal and backups. | [Setup](https://github.com/SHMAX-Project/SHMAX#быстрый-старт) · [English](https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md) |
 | **[ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)** | Connect entry and exit nodes, route selected services, issue subscriptions and manage device access and quotas from a web UI or CLI. | [Installation](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [English](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) |
-| **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** | Evaluate a Debian network control plane with Safe Apply, WireGuard, Xray Center and operator diagnostics. | [Beta.4 release & limitations](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v0.1.0-beta.4) |
-
-Start with **SHMAX** for a focused messaging workflow, **ARA VPN** for a network you host yourself, or **DuckOS** for an experimental Linux networking platform. DuckOS is a prerelease for isolated evaluation.
+| **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** | Turn a fresh Debian 13 machine into a router with one command. Manage it from a web panel that runs on the router itself. | [Install](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/install.md) · [Latest release](https://github.com/CrazyDuckLab/DuckOS/releases/latest) |
 
 ## What I care about
 
@@ -28,7 +26,7 @@ The code spans **Go, Python, TypeScript/React and shell**, with Linux and Debian
 
 - **[SHMAX](https://github.com/SHMAX-Project/SHMAX)** — переписка MAX через Telegram: темы чатов, права команд, журнал доставки и резервные копии.
 - **[ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)** — своя VPN-сеть: входные и выходные серверы, правила для сервисов, подписки и лимиты.
-- **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** — платформа управления сетью на Debian с подтверждением изменений и откатом. Сейчас — beta для отдельного стенда.
+- **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** превращает компьютер или виртуальную машину с Debian 13 в маршрутизатор. Установка одной командой, управление через встроенную веб-панель. [Инструкция на русском](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/user/quick-start-ru.md) · [Скачать стабильную версию](https://github.com/CrazyDuckLab/DuckOS/releases/latest).
 
 ## Feedback
 
