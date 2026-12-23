@@ -22,7 +22,7 @@ A customer sends a photo in MAX. Your team sees it in a Telegram topic and can r
 
 Turn a spare computer or VM with a fresh Debian 13 installation into a router. Try it with one laptop first. Check the address it gets, the DNS server it uses and whether it can still reach the Internet after a reboot. The web panel runs on the router.
 
-[v1.0.2](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.2) · [Install](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/install.md) · [Try a home router](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/use-cases/home-gateway.md)
+[v1.0.3](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.3) · [Install](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/install.md) · [Try a home router](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/use-cases/home-gateway.md)
 
 ## По-русски
 
@@ -38,7 +38,7 @@ Turn a spare computer or VM with a fresh Debian 13 installation into a router. T
 
 **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** превращает компьютер или виртуальную машину с чистой установкой Debian 13 в маршрутизатор. Панель работает на самом роутере. Через неё можно проверить, какой адрес получил ноутбук, куда идёт трафик и почему за туннелем недоступна соседняя сеть.
 
-[v1.0.2](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.2) · [Как устроен DuckOS](https://github.com/CrazyDuckLab/DuckOS/blob/main/README.ru.md) · [Установка и первый вход](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/user/quick-start-ru.md)
+[v1.0.3](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.3) · [Как устроен DuckOS](https://github.com/CrazyDuckLab/DuckOS/blob/main/README.ru.md) · [Установка и первый вход](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/user/quick-start-ru.md)
 
 ## Feedback · Обратная связь
 
