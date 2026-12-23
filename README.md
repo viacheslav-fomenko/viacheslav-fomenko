@@ -8,7 +8,7 @@ I build tools for the Debian servers I run. Here’s how I use them to route tra
 
 ### [ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)
 
-You start a video on your phone and finish it on the TV. Both can use the same exit abroad while local sites see your usual address. Change the rule on the server and keep the subscription link on both devices.
+You start a video on your phone and finish it on the TV. If you run ARA at home, you can send video through a server abroad and open local sites through your home connection. Change the rule on the server and keep the subscription link on both devices.
 
 [v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [How routing works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install on Debian 13](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Choose a setup](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md)
 
@@ -22,13 +22,13 @@ A customer sends a photo in MAX. Your team sees it in a Telegram topic and can r
 
 Turn a spare computer or VM with a fresh Debian 13 installation into a router. Try it with one laptop first. Check the address it gets, the DNS server it uses and whether it can still reach the Internet after a reboot. The web panel runs on the router.
 
-[v1.0.1](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.1) · [Install](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/install.md) · [Try a home router](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/use-cases/home-gateway.md)
+[v1.0.2](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.2) · [Install](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/install.md) · [Try a home router](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/use-cases/home-gateway.md)
 
 ## По-русски
 
 Пишу программы для своих серверов на Debian 13. Одна выбирает маршрут для каждого сайта, другая связывает MAX с Telegram, третья превращает компьютер в роутер.
 
-**[ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)** позволяет выбрать маршрут для каждого сервиса. Например, видео на телефоне и телевизоре можно смотреть через один зарубежный сервер, а местные сайты открывать через домашний интернет. Если у видеосервиса сменится домен, достаточно поправить правило на сервере.
+**[ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)** позволяет выбрать маршрут для каждого сервиса. Если ARA работает у вас дома, видео на телефоне и телевизоре можно направить через один зарубежный сервер, а местные сайты открывать через домашний интернет. Если у видеосервиса сменится домен, достаточно поправить правило на сервере.
 
 [v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [Установка](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Как выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md)
 
@@ -38,7 +38,7 @@ Turn a spare computer or VM with a fresh Debian 13 installation into a router. T
 
 **[DuckOS](https://github.com/CrazyDuckLab/DuckOS)** превращает компьютер или виртуальную машину с чистой установкой Debian 13 в маршрутизатор. Панель работает на самом роутере. Через неё можно проверить, какой адрес получил ноутбук, куда идёт трафик и почему за туннелем недоступна соседняя сеть.
 
-[v1.0.1](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.1) · [Как устроен DuckOS](https://github.com/CrazyDuckLab/DuckOS/blob/main/README.ru.md) · [Установка и первый вход](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/user/quick-start-ru.md)
+[v1.0.2](https://github.com/CrazyDuckLab/DuckOS/releases/tag/v1.0.2) · [Как устроен DuckOS](https://github.com/CrazyDuckLab/DuckOS/blob/main/README.ru.md) · [Установка и первый вход](https://github.com/CrazyDuckLab/DuckOS/blob/main/docs/user/quick-start-ru.md)
 
 ## Feedback · Обратная связь
 
